@@ -10,4 +10,11 @@ export class TextEditorService implements ITextEditorService {
     // What ever text value is send will be overwritten on top of current text.
     textEditor.setText(text);
   }
+
+  removeTextFromLast(textEditor: TextEditor, len: number) {
+    const newText = textEditor
+      .getText()
+      .slice(0, textEditor.getLengthOfText() - len);
+    this.overWrite(textEditor, newText);
+  }
 }

@@ -2,8 +2,7 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CommandManager = void 0;
 class CommandManager {
-    constructor(textEditor, commandStack) {
-        this.textEditor = textEditor;
+    constructor(commandStack) {
         this.commandStack = commandStack;
     }
     execute(command) {

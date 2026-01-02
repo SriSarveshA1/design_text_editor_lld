@@ -12,6 +12,9 @@ class TextEditor {
     getText() {
         return this.text;
     }
+    getLengthOfText() {
+        return this.text.length;
+    }
     setText(text) {
         this.text = text;
     }

@@ -16,7 +16,7 @@ const textService = new textEditorService_1.TextEditorService();
 const command1 = new typeCommand_1.TypeCommand(textEditor, "First", textService);
 const command2 = new typeCommand_1.TypeCommand(textEditor, "Second", textService);
 // Then call the commandManager with the created text editor
-const cmManager = new commandManager_1.CommandManager(textEditor, commandStack);
+const cmManager = new commandManager_1.CommandManager(commandStack);
 cmManager.execute(command1);
 console.log("text after command1", textEditor.getText());
 cmManager.execute(command2);

@@ -15,6 +15,10 @@ export class TextEditor {
     return this.text;
   }
 
+  getLengthOfText(): number {
+    return this.text.length;
+  }
+
   setText(text: string) {
     this.text = text;
   }
